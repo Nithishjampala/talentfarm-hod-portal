@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # TalentFarm HOD Management Portal — Realtime Database Edition
 
 ## Included
@@ -86,3 +87,6 @@ HODs now register themselves at `/register` using only name, email, password, co
 
 ### Roll Number formatting
 The Excel importer reads worksheet values in raw mode and converts Roll No to a string before upload. Numeric roll numbers such as `251001009097` are therefore stored and displayed as text, not reformatted as scientific notation. If the source workbook has already rounded a value or lost leading zeros, restore the correct value in the source Excel file before importing.
+=======
+# talentfarm-hod-portal
+>>>>>>> 61545a256daabbfdf79a141173d9638cfa228054
